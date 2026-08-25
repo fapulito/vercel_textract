@@ -1,3 +1,5 @@
+
+
 # AI-Powered Document Intelligence Platform
 ## AWS AI Agent Global Hackathon Submission
 
@@ -34,7 +36,7 @@ This application transforms traditional OCR into an **intelligent document analy
 ### 💼 Freemium Business Model
 - **Free Tier**: 5 documents/month, 2 LLM analyses, 3 pages max
 - **Pro Tier**: 200 documents/month, 50 LLM analyses, 50 pages max ($10/month)
-- **Enterprise Tier**: 1000 documents/month, 500 LLM analyses, API access ($99/month)
+- **Enterprise Tier**: 1000 documents/month, 500 LLM analyses, 100 pages max, API access ($99/month)
 
 ### 🔐 Security & Authentication
 - Google OAuth 2.0 integration
